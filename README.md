@@ -2,11 +2,11 @@
 
 <div align="center">
   
-  [![Typing Animation](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Quality+Engineer;AI+Tool+Explorer;Continuous+Learner;Building+Robust+Systems)](https://github.com/vrnjoshi)
+  [![Typing Animation](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Quality+Engineer;Curious+Investigator;AI+Tool+Tinkerer;Always+Learning)](https://github.com/vrnjoshi)
 
 </div>
 
-A Quality Engineer passionate about **product testing**, **observability**, and **continuous learning**. I'm fascinated by building robust systems and leveraging AI to solve real-world problems.
+A Quality Engineer who enjoys digging beneath "did the test pass?" to understand *what pattern explains the behavior*. I spend my time working on **test automation**, **service observability**, and **AI-assisted workflows**—trying to turn ambiguous system behavior into something measurable, testable, and a little more reliable every day.
 
 ---
 
@@ -20,23 +20,28 @@ A Quality Engineer passionate about **product testing**, **observability**, and 
 {
   "name": "Varun Joshi",
   "role": "Sr. Quality Engineer",
-  "focus": [
-    "Quality Engineering",
-    "Security Testing",
-    "AI Tools & Automation"
+  "approach": [
+    "Observe & Question",
+    "Correlate Signals",
+    "Verify & Automate"
   ],
-  "learning": "OAuth 2/OIDC & AI-Powered Testing"
+  "focus": [
+    "API & Service Validation (gRPC / HTTP)",
+    "Closing Test Coverage Gaps",
+    "AI Workflows & Prompt Hygiene",
+    "Performance & Reliability Signals"
+  ]
 }
 ```
 
 </td>
 <td width="50%">
 
-**🛠️ Tech Stack**
-- Java, Python, C#
-- Observability Tools
-- Testing Frameworks
-- AI/ML Tools
+**🛠️ What I Work With**
+- **Languages:** Python, TypeScript, Java, C#
+- **Quality & Testing:** API/gRPC validation, dependency mocking, CI test automation, security & edge-case checklists
+- **Observability:** Service baselines, latency trend analysis, operational metrics
+- **AI & Agents:** Practical AI coding workflows, agentic tools (Semantic Kernel, MCP, Slack Bolt), auditing shared AI instructions/skills
 
 </td>
 </tr>
@@ -44,35 +49,56 @@ A Quality Engineer passionate about **product testing**, **observability**, and 
 
 ---
 
-## 📚 Featured Projects
+## 📚 Recent Projects & Experiments
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧪 [vibe-qa](https://github.com/vrnjoshi/vibe-qa)
+**QA Handbook for AI-Generated Code**  
+A collection of practical checklists, common AI failure patterns, and testing workflows aimed at helping builders catch edge cases, security gaps, and misconfigurations in AI-assisted ("vibe-coded") apps.
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 [vibe-qa-agent](https://github.com/vrnjoshi/vibe-qa-agent)
+**Slack QA Review Agent**  
+Built for the Slack Agent Builder Challenge using Python (Bolt) and Groq. It takes a feature description, snippet, or PR link and runs it against the `vibe-qa` checklist to highlight potential testing focus areas.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🪐 [vedic-panchang-v2](https://github.com/vrnjoshi/vedic-panchang-v2) & [v1](https://github.com/vrnjoshi/vedic-panchang)
+**Interactive Vedic Panchang Calculator**  
+A personal side project built with TypeScript, React, and Next.js exploring astronomical calculations and interactive 3D visualizations of traditional Panchang elements.
+
+</td>
+<td width="50%" valign="top">
+
+### 🌍 [GreenSentry](https://github.com/vrnjoshi/GreenSentry)
+**Agentic Carbon & Code Efficiency Auditor**  
+Built for the Microsoft AI Dev Days Hackathon using Semantic Kernel and Azure MCP. Estimates local/cloud carbon usage and suggests code refactors for better energy efficiency.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🔍 How I Approach Quality
+
+Rather than relying on a single framework, I try to follow a simple loop when looking at complex systems:
 
 ```
-┌─ GreenSentry (🔭 Work)
-│  ├─ Sustainability focused
-│  ├─ IoT integration
-│  └─ Status: Active & Growing
-│
-├─ Quality Testing (🧪 Expertise)
-│  ├─ Automation & Testing
-│  ├─ Observability focus
-│  └─ Status: Ongoing Excellence
-│
-└─ AI Tools Exploration (🤖 Daily)
-   ├─ Practical AI usage
-   ├─ Work & Personal projects
-   └─ Status: In Progress
+Observe ──► Question ──► Correlate ──► Verify ──► Automate
 ```
 
-**📊 Skill Distribution**
-
-```
-Quality Engineering    ████████████████████ 95%
-Testing Automation     ██████████████████░░ 85%
-Python & Java          ██████████████░░░░░░ 75%
-AI Tools & ChatGPT     ██████████████░░░░░░ 75%
-Cloud & Observability  ████████████░░░░░░░░ 65%
-Security Testing       ██████████░░░░░░░░░░ 55%
-```
+- **Finding systematic gaps:** Auditing existing repositories to spot untested code paths, mocking external dependencies, and adding repeatable tests so teams can ship with a bit more confidence.
+- **Interrogating metrics:** Looking past daily pass/fail numbers in gRPC and HTTP service reports to understand historical baselines, missing calls, and subtle latency shifts.
+- **Enabling better AI habits:** Experimenting with AI coding assistants daily—and helping audit shared prompts, instructions, and skills so they stay helpful and accurate as codebases evolve.
 
 ---
 
@@ -82,7 +108,7 @@ Security Testing       ██████████░░░░░░░░░
 
 ### ✍️ Random Blabbering on Medium
 
-> I occasionally blabber my thoughts out on Medium when the mood strikes. Currently 2 articles in, but who knows where this goes? 😄
+> I occasionally write down my thoughts on Medium when the mood strikes. Still early in the journey, just sharing notes on things I learn along the way. 😄
 
 [![Medium](https://img.shields.io/badge/Medium-@jsh.vrn-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@jsh.vrn)
 
@@ -104,42 +130,26 @@ Security Testing       ██████████░░░░░░░░░
 
 ---
 
-## 🌟 Quick Stats
-
-<div align="center">
-
-| Metric | Value |
-|--------|-------|
-| 🎯 **Focus** | Quality & Reliability |
-| 🚀 **Passion** | Automation & AI Tools |
-| 🤖 **Daily Usage** | AI for Work & Personal |
-| 💬 **Open To** | Testing, QA & Tech Discussions |
-| 📈 **Always** | Learning & Experimenting |
-
-</div>
-
----
-
-## 💡 What I Believe In
+## 💡 Things I Value
 
 <table>
 <tr>
 <td align="center" width="33%">
 
-### 🔄 Continuous Integration
-Quality is a journey, not a destination. Iterate, test, improve.
+### 🔎 Curiosity Over Assumptions
+Tests passing is a good start, but understanding *why* a system behaves the way it does is where the real learning happens.
 
 </td>
 <td align="center" width="33%">
 
-### 🤝 Collaboration
-Best solutions come from diverse perspectives and teamwork.
+### 🤝 Shared Enablement
+Quality works best when we build checklists, repeatable tests, and clear tooling that make everyone's job easier.
 
 </td>
 <td align="center" width="33%">
 
-### 🧠 Innovation
-Leverage AI and automation to solve problems smarter, not harder.
+### 🛠️ Thoughtful Automation
+Using AI and automation to handle the repetitive heavy lifting, while keeping a healthy skepticism for the results.
 
 </td>
 </tr>
@@ -149,9 +159,9 @@ Leverage AI and automation to solve problems smarter, not harder.
 
 <div align="center">
 
-### 🤝 Let's Collaborate!
+### 🤝 Always Happy to Chat!
 
-I'm always open to discussions about testing strategies, quality engineering, AI tools, and innovative tech solutions.
+If you're interested in quality engineering, testing AI-generated software, observability, or just swapping notes on side projects, feel free to reach out.
 
 **[Connect on LinkedIn](https://linkedin.com/in/va3unjoshi)** • **[Read Articles](https://medium.com/@jsh.vrn)** • **[Follow on GitHub](https://github.com/vrnjoshi)**
 
