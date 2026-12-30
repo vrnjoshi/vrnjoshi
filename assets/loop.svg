@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 106" width="840" height="106" role="img" aria-label="Quality loop: Observe, Question, Correlate, Verify, Automate">
+  <style>
+    .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+
+    @keyframes travel {
+      0% { transform: translateX(0px); opacity: 0; }
+      6% { opacity: 1; }
+      94% { opacity: 1; }
+      100% { transform: translateX(656px); opacity: 0; }
+    }
+    .pulseDot { animation: travel 6s linear infinite; }
+
+    @keyframes glow1 { 0%, 14% { stroke: #38bdf8; } 22%, 100% { stroke: #263041; } }
+    @keyframes glow2 { 0%, 16% { stroke: #263041; } 20%, 34% { stroke: #38bdf8; } 42%, 100% { stroke: #263041; } }
+    @keyframes glow3 { 0%, 36% { stroke: #263041; } 40%, 54% { stroke: #2dd4bf; } 62%, 100% { stroke: #263041; } }
+    @keyframes glow4 { 0%, 56% { stroke: #263041; } 60%, 74% { stroke: #2dd4bf; } 82%, 100% { stroke: #263041; } }
+    @keyframes glow5 { 0%, 76% { stroke: #263041; } 80%, 94% { stroke: #3fb950; } 100% { stroke: #263041; } }
+
+    .n1 { animation: glow1 6s linear infinite; }
+    .n2 { animation: glow2 6s linear infinite; }
+    .n3 { animation: glow3 6s linear infinite; }
+    .n4 { animation: glow4 6s linear infinite; }
+    .n5 { animation: glow5 6s linear infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pulseDot, .n1, .n2, .n3, .n4, .n5 { animation: none; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="838" height="104" rx="12" fill="#0d1117" stroke="#263041" stroke-width="1.2"/>
+
+  <!-- Connecting track -->
+  <line x1="92" y1="48" x2="748" y2="48" stroke="#263041" stroke-width="2" stroke-dasharray="5 5"/>
+  <!-- Animated traveling signal dot -->
+  <circle cx="92" cy="48" r="4.5" fill="#38bdf8" class="pulseDot"/>
+
+  <!-- Node 1: Observe -->
+  <g transform="translate(30, 26)">
+    <rect width="124" height="44" rx="9" fill="#161b22" stroke="#263041" stroke-width="1.6" class="n1"/>
+    <text x="62" y="21" text-anchor="middle" class="mono" font-size="10" fill="#6e7681">01</text>
+    <text x="62" y="36" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#e6edf3">Observe</text>
+  </g>
+
+  <!-- Node 2: Question -->
+  <g transform="translate(194, 26)">
+    <rect width="124" height="44" rx="9" fill="#161b22" stroke="#263041" stroke-width="1.6" class="n2"/>
+    <text x="62" y="21" text-anchor="middle" class="mono" font-size="10" fill="#6e7681">02</text>
+    <text x="62" y="36" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#e6edf3">Question</text>
+  </g>
+
+  <!-- Node 3: Correlate -->
+  <g transform="translate(358, 26)">
+    <rect width="124" height="44" rx="9" fill="#161b22" stroke="#263041" stroke-width="1.6" class="n3"/>
+    <text x="62" y="21" text-anchor="middle" class="mono" font-size="10" fill="#6e7681">03</text>
+    <text x="62" y="36" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#e6edf3">Correlate</text>
+  </g>
+
+  <!-- Node 4: Verify -->
+  <g transform="translate(522, 26)">
+    <rect width="124" height="44" rx="9" fill="#161b22" stroke="#263041" stroke-width="1.6" class="n4"/>
+    <text x="62" y="21" text-anchor="middle" class="mono" font-size="10" fill="#6e7681">04</text>
+    <text x="62" y="36" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#e6edf3">Verify</text>
+  </g>
+
+  <!-- Node 5: Automate -->
+  <g transform="translate(686, 26)">
+    <rect width="124" height="44" rx="9" fill="#161b22" stroke="#263041" stroke-width="1.6" class="n5"/>
+    <text x="62" y="21" text-anchor="middle" class="mono" font-size="10" fill="#6e7681">05</text>
+    <text x="62" y="36" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#e6edf3">Automate</text>
+  </g>
+
+  <!-- Bottom note -->
+  <text x="420" y="90" text-anchor="middle" class="mono" font-size="10.5" fill="#7d8590">repeat when the dashboard looks suspiciously calm</text>
+</svg>
