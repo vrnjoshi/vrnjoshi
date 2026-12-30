@@ -76,6 +76,7 @@ profile = {
 - Practical QA workflows and agents for AI-generated code (`vibe-qa` & `vibe-qa-agent`)
 - Daily gRPC/HTTP baseline monitoring, IAM/OIDC validation, and GitOps QE tooling at work
 - Keeping up with AI coding tools without letting stale prompts linger in shared repos
+
 <!-- END_CURRENT -->
 
 ---
