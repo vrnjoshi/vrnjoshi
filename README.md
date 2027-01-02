@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Varun Joshi — Senior Quality Engineer" width="100%" />
-
-<img src="./assets/varun-walk.gif" alt="Pixel-art Varun chasing a bug across the baseline" width="100%" />
+<img src="./assets/hero.svg" alt="Varun Joshi — Software Engineer" width="100%" />
 
 </div>
 
@@ -139,3 +137,9 @@ I occasionally put thoughts down on Medium when something is worth writing out�
 [![GitHub](https://img.shields.io/badge/GitHub-vrnjoshi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vrnjoshi)
 
 If you want to talk shop about quality engineering, testing AI-generated software, observability, or side projects, feel free to reach out.
+
+<div align="center">
+
+<img src="./assets/varun-walk.gif" alt="Pixel-art Varun chasing a bug across the baseline" width="100%" />
+
+</div>
